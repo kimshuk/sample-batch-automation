@@ -1,0 +1,17 @@
+{
+  "name": "sample-batch-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "운영 자동화 배치 샘플 레포",
+  "scripts": {
+    "job:daily-analytics": "node src/jobs/runDailyAnalyticsReport.js",
+    "job:coupon": "node src/jobs/runMonthlyCouponAutomation.js",
+    "job:export-last-viewed": "node src/jobs/runExportLastViewedUsers.js",
+    "seed:demo": "node src/seed/seedDemoData.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "sequelize": "^6.37.3",
+    "sqlite3": "^5.1.7"
+  }
+}
